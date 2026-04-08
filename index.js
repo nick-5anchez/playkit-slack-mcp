@@ -1,1 +1,1 @@
-require("@modelcontextprotocol/server-slack")
+import("@modelcontextprotocol/server-slack/dist/index.js").catch(console.error);
